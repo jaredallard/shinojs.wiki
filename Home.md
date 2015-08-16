@@ -1,3 +1,4 @@
 Welcome to the shinojs wiki!
 
-Look on the right nav for pages.
+* [commands.json documentation](https://github.com/jaredallard/shinojs/wiki/commands.json)
+* [shinojs.rules object](#)
