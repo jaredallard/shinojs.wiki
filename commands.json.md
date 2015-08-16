@@ -24,6 +24,7 @@ Contains: Array of [event object](#events-object)
  * one-shot - execute on `target` "run-level"
   * init - right after the event table is parsed
   * stream - right after the bot is successfully connected to the stream.
+
  **NOTE:** One-shots are deleted from the event table after run.
 
 
@@ -41,11 +42,13 @@ Contains: Array of [commands object](#commands-object)
   * public - public tweets
 
  **NOTE:** Mentions don't show up in the home timeline, nor the same for home and mentions.
+
  **NOTE:** Your bots tweets are filtered from any and all events.
  
  * pattern - **object** | **array** with multiple objects **Optional**
   * string - **string** regex pattern
   * flag - **string** regex flag
+
  * command - one word to match, mentions only. **Optional**
  * validator - **function** to execute, on false fail, on true success. Can be array of function names.
  * function - **function** to execute on pattern match, command match, or etc.
