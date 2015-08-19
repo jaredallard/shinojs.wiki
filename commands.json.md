@@ -49,7 +49,8 @@ Contains: Array of [commands object](#commands-object)
   * string - **string** regex pattern
   * flag - **string** regex flag
 
- * command - one word to match, mentions only. **Optional**
+ * order - **string** lower number is better, **Optional** **default**=0
+ * command - **string** one word to match, mentions only. **Optional**
  * validator - **function** to execute, on false fail, on true success. Can be array of function names.
  * function - **function** to execute on pattern match, command match, or etc.
  * response - **string** handlebarsjs template that is precompilied **Optional**
@@ -66,6 +67,16 @@ Contains: Array of [streams](#streams)
  * home - allows access to the home stream
  * mentions - allows access to the mentions stream
  * public - allows access to the public stream
+
+### `public_opts`
+
+Type: object
+
+Contains: n/a
+
+* endpoint - **string** statuses/<your-endpoint> (not slash needed)
+* opts - **object** pass to T.stream, i.e track param.
+
  
 
 
